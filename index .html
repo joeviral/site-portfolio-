@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joe Tech – Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- EmailJS -->
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script>
+        (function() {
+            emailjs.init("cvmsZjVkWkyQVGByG"); // Your Public Key
+        })();
+    </script>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav class="nav">
+    <div class="logo">Joe Tech</div>
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="hero-text">
+        <h1>Hello, I’m <span class="name">Joe Tech</span></h1>
+        <p>A passionate Graphic Designer & UI/UX Designer delivering clean, modern and creative digital experiences.</p>
+        <button class="cta" onclick="openWhatsApp()">Hire Me</button>
+    </div>
+
+    <!-- Auto-sliding Image -->
+    <div class="hero-img">
+        <img id="profile-img" src="profile.png
+            " alt="Profile Image">
+    </div>
+</section>
+
+<!-- Services Section -->
+<section id="services" class="services">
+    <h2>My Services</h2>
+
+    <div class="service-box">
+        <h3>Graphic Design</h3>
+        <p>I create eye-catching flyers, logos, banners, posters and branding designs that stand out.</p>
+    </div>
+
+    <div class="service-box">
+        <h3>UI/UX Design</h3>
+        <p>I design clean and user-friendly website & app interfaces that give users the best experience.</p>
+    </div>
+
+    <div class="service-box">
+        <h3>Brand Identity</h3>
+        <p>Helping brands look professional and consistent across all platforms.</p>
+    </div>
+</section>
+
+<!-- Portfolio Section -->
+<section id="portfolio" class="portfolio">
+    <h2>Recent Projects</h2>
+    <div class="portfolio-grid">
+        <img src="work1.jpg" alt="Design Project">
+        <img src="work2.jpg" alt="Design Project">
+        <img src="work3.jpg" alt="Design Project">
+        <img src="work4.jpg" alt="Design Project">
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact">
+    <h2>Contact Me</h2>
+
+    <form id="contact-form">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Message..." required></textarea>
+        <button type="submit" class="submit-btn">Send Message</button>
+    </form>
+
+    <p id="status"></p>
+</section>
+
+<!-- Floating WhatsApp Button -->
+<a href="#" class="whatsapp-btn" onclick="openWhatsApp()">
+    <img src="whatsapp.png" alt="WhatsApp">
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
